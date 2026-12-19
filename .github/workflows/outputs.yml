@@ -12,7 +12,7 @@ jobs:
 
     steps:
       - name: error cmmd
-        run: cd pavan
+        run: ls
       - name: triggered on error
         if: ${{ failure() }}
         run: |
