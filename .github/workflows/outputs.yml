@@ -17,4 +17,12 @@ jobs:
         run: |
           echo $?
           echo "cmd failed"
+        
+      - name: on success
+        if: ${{ success() }}
+        run: echo $?
+
+      - name: always
+        if: ${{ always() }}
+        run: echo "Its over"
 
